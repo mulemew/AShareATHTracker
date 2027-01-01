@@ -5,7 +5,7 @@
     "name": "华翔股份",
     "board": "主板",
     "today_high": 31.5,
-    "prev_ath": 30.4,
+    "prev_ath": 31.5,
     "prev_ath_date": "2026-12-22",
     "now_price": 30.81,
     "close_yesterday": 28.84,
@@ -49,11 +49,11 @@
     "driving_concept": "机构重仓",
     "driving_concept_rank": -1,
     "recent_announcements": [
+      "[2027-01-01] 北京市康达律师事务所关于山西华翔集团股份有限公司2024年限制性股票激励计划预留授予部分第一期解锁条件成就及回购注销部分限制性股票相关事项的法律意见书",
+      "[2027-01-01] 北京市康达律师事务所关于山西华翔集团股份有限公司2024年限制性股票激励计划首次授予部分第二期解锁条件成就及回购注销部分限制性股票相关事项的法律意见书",
       "[2026-12-24] 关于完成董事会换届选举及聘任高级管理人员、证券事务代表的公告",
       "[2026-12-24] 第四届董事会第一次会议决议公告",
-      "[2026-12-24] 关于选举职工代表董事的公告",
-      "[2026-12-24] 2026年第三次临时股东会决议公告",
-      "[2026-12-24] 关于聘任董事会秘书的公告"
+      "[2026-12-24] 关于选举职工代表董事的公告"
     ]
   },
   {
@@ -62,7 +62,7 @@
     "name": "峨眉山Ａ",
     "board": "主板",
     "today_high": 23.68,
-    "prev_ath": 23.45,
+    "prev_ath": 23.68,
     "prev_ath_date": "2015-06-30",
     "now_price": 23.28,
     "close_yesterday": 21.53,
@@ -103,8 +103,8 @@
     "broke_ma20_after_ath": false,
     "industry": "自然景区",
     "concept": "智慧政务/旅游概念/西部大开发/成渝特区/旅游酒店",
-    "driving_concept": "西部大开发",
-    "driving_concept_rank": -1,
+    "driving_concept": "旅游概念",
+    "driving_concept_rank": 55,
     "recent_announcements": [
       "[2026-12-22] 峨眉山旅游股份有限公司股票交易异常波动公告",
       "[2026-12-30] 股票交易异常波动公告",
@@ -117,7 +117,7 @@
     "name": "福赛科技",
     "board": "创业板",
     "today_high": 236.0,
-    "prev_ath": 218.0,
+    "prev_ath": 236.0,
     "prev_ath_date": "2026-12-16",
     "now_price": 234.96,
     "close_yesterday": 209.0,
@@ -174,7 +174,7 @@
     "name": "光洋股份",
     "board": "主板",
     "today_high": 33.91,
-    "prev_ath": 32.64,
+    "prev_ath": 33.91,
     "prev_ath_date": "2026-12-17",
     "now_price": 33.5,
     "close_yesterday": 30.83,
@@ -229,7 +229,7 @@
     "name": "中国外运",
     "board": "主板",
     "today_high": 7.88,
-    "prev_ath": 7.85,
+    "prev_ath": 7.88,
     "prev_ath_date": "2025-09-30",
     "now_price": 7.82,
     "close_yesterday": 7.82,
@@ -273,7 +273,8 @@
     "driving_concept": "机构重仓",
     "driving_concept_rank": -1,
     "recent_announcements": [
-      "[2026-12-25] 关于为控股子公司提供担保的公告"
+      "[2026-12-25] 关于为控股子公司提供担保的公告",
+      "[2027-01-01] 关于为控股子公司提供担保的公告"
     ]
   },
   {
@@ -282,7 +283,7 @@
     "name": "青岛港",
     "board": "主板",
     "today_high": 11.99,
-    "prev_ath": 11.9,
+    "prev_ath": 11.99,
     "prev_ath_date": "2026-12-28",
     "now_price": 11.85,
     "close_yesterday": 11.88,
@@ -323,8 +324,8 @@
     "broke_ma20_after_ath": false,
     "industry": "航运港口",
     "concept": "华为概念/区块链/机构重仓/AH股/中韩自贸区",
-    "driving_concept": "机构重仓",
-    "driving_concept_rank": -1,
+    "driving_concept": "中韩自贸区",
+    "driving_concept_rank": 46,
     "recent_announcements": [
       "[2026-12-30] H股公告",
       "[2026-12-30] 上海市锦天城律师事务所关于青岛港国际股份有限公司2026年第一次临时股东会的法律意见书",
@@ -339,7 +340,7 @@
     "name": "隆鑫通用",
     "board": "主板",
     "today_high": 19.1,
-    "prev_ath": 18.64,
+    "prev_ath": 19.1,
     "prev_ath_date": "2026-12-28",
     "now_price": 18.85,
     "close_yesterday": 18.49,
@@ -380,8 +381,8 @@
     "broke_ma20_after_ath": false,
     "industry": "摩托车",
     "concept": "地摊经济/充电桩/西部大开发/机构重仓/交运设备",
-    "driving_concept": "机构重仓",
-    "driving_concept_rank": -1,
+    "driving_concept": "地摊经济",
+    "driving_concept_rank": 70,
     "recent_announcements": [
       "[2026-12-26] 隆鑫通用动力股份有限公司关于控股股东所持公司部分股份解除质押的公告",
       "[2026-12-31] 隆鑫通用动力股份有限公司关于2027年度日常关联交易预计额度的公告",
@@ -395,7 +396,7 @@
     "name": "江苏银行",
     "board": "主板",
     "today_high": 13.87,
-    "prev_ath": 13.86,
+    "prev_ath": 13.87,
     "prev_ath_date": "2026-12-08",
     "now_price": 13.51,
     "close_yesterday": 13.83,
@@ -436,8 +437,8 @@
     "broke_ma20_after_ath": true,
     "industry": "银行Ⅱ",
     "concept": "区块链/互联网金融/疑似减持受限/低市盈率/金融地产风格",
-    "driving_concept": "疑似减持受限",
-    "driving_concept_rank": -1,
+    "driving_concept": "低市盈率",
+    "driving_concept_rank": 13,
     "recent_announcements": [
       "[2026-12-19] 江苏银行关于董事任职资格获监管机构核准的公告",
       "[2026-12-22] 江苏银行董事会决议公告",
@@ -452,7 +453,7 @@
     "name": "陕西煤业",
     "board": "主板",
     "today_high": 30.48,
-    "prev_ath": 30.09,
+    "prev_ath": 30.48,
     "prev_ath_date": "2026-12-21",
     "now_price": 30.06,
     "close_yesterday": 29.98,
@@ -544,8 +545,8 @@
     "broke_ma20_after_ath": false,
     "industry": "银行Ⅱ",
     "concept": "证金持股/机构重仓/AH股/疑似减持受限/低市盈率",
-    "driving_concept": "机构重仓",
-    "driving_concept_rank": -1,
+    "driving_concept": "低市盈率",
+    "driving_concept_rank": 13,
     "recent_announcements": [
       "[2026-12-25] 中信银行股份有限公司董事会会议决议公告",
       "[2026-12-29] 中信银行股份有限公司董事会会议决议公告"
@@ -598,8 +599,8 @@
     "broke_ma20_after_ath": false,
     "industry": "银行Ⅱ",
     "concept": "互联网金融/西部大开发/机构重仓/疑似减持受限/低市盈率",
-    "driving_concept": "机构重仓",
-    "driving_concept_rank": -1,
+    "driving_concept": "低市盈率",
+    "driving_concept_rank": 13,
     "recent_announcements": [
       "[2026-12-24] 成都银行股份有限公司第八届董事会第三十四次(临时)会议决议公告"
     ]
@@ -610,7 +611,7 @@
     "name": "杭州银行",
     "board": "主板",
     "today_high": 18.49,
-    "prev_ath": 18.46,
+    "prev_ath": 18.49,
     "prev_ath_date": "2026-12-29",
     "now_price": 18.18,
     "close_yesterday": 18.4,
@@ -651,10 +652,9 @@
     "broke_ma20_after_ath": false,
     "industry": "银行Ⅱ",
     "concept": "互联网金融/机构重仓/疑似减持受限/低市盈率/金融地产风格",
-    "driving_concept": "机构重仓",
-    "driving_concept_rank": -1,
+    "driving_concept": "低市盈率",
+    "driving_concept_rank": 13,
     "recent_announcements": [
-      "[2026-12-17] 杭州银行第九届董事会第三次会议决议公告",
       "[2026-12-18] 杭州银行股份有限公司投资者关系活动记录表2026-09",
       "[2026-12-23] 杭州银行第九届董事会第四次会议决议公告"
     ]
